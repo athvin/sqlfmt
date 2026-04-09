@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Profiling output
+dhat-heap.json
